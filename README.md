@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0268-missing-number) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1672-richest-customer-wealth) |
 | [2643-row-with-maximum-ones](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/2643-row-with-maximum-ones) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0867-transpose-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1389-create-target-array-in-the-given-order) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/2181-merge-nodes-in-between-zeros) |
