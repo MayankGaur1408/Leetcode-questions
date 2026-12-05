@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3028-ant-on-the-boundary](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3028-ant-on-the-boundary) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/4020-elevator-requests-i) |
 ## Two Pointers
 |  |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3110-score-of-a-string) |
 | [3146-permutation-difference-between-two-strings](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1021-remove-outermost-parentheses) |
 | [2000-reverse-prefix-of-word](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/2000-reverse-prefix-of-word) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Linked List
 |  |
 | ------- |
