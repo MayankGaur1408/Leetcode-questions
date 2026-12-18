@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0014-longest-common-prefix) |
 | [0048-rotate-image](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0054-spiral-matrix) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0344-reverse-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0771-jewels-and-stones](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0771-jewels-and-stones) |
@@ -341,4 +343,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
