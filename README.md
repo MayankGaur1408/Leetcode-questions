@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0724-find-pivot-index) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0896-monotonic-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0922-sort-array-by-parity-ii) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Minimax
@@ -349,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0014-longest-common-prefix) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
