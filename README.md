@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0268-missing-number) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0055-jump-game) |
 | [1323-maximum-69-number](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1323-maximum-69-number) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1903-largest-odd-number-in-string](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/1903-largest-odd-number-in-string) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/MayankGaur1408/Leetcode-questions/tree/master/0055-jump-game) |
 ## Number Theory
 |  |
 | ------- |
